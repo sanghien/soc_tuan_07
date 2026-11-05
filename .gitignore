@@ -1,0 +1,10 @@
+# Ket qua bien dich va mo phong
+**/run_sv/obj/
+**/run_sv/waves/
+**/run_sv/*.log
+
+# File song mo phong
+*.vcd
+*.fst
+**/run_sv/obj_*/
+/_deps/

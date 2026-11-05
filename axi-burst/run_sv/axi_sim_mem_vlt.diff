@@ -1,0 +1,6 @@
+117,118c117,118
+<   axi_pkg::resp_t rerr[addr_t] = '{default: axi_pkg::RESP_OKAY};
+<   axi_pkg::resp_t werr[addr_t] = '{default: axi_pkg::RESP_OKAY};
+---
+>   axi_pkg::resp_t rerr[addr_t];
+>   axi_pkg::resp_t werr[addr_t];
